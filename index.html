@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kenali Judol | Edukasi</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#10131d;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ background:#1b2233;padding:25px 15px;
+ text-align:center;border-bottom:2px solid #e5ad35;
+}
+h1{color:#ffc84a}
+main{max-width:600px;margin:25px auto;padding:15px}
+.card{
+ background:#1b2233;padding:20px;
+ border-radius:14px;margin-bottom:18px;
+ border:1px solid #394258;
+}
+h2{color:#ffc84a}
+.balance{
+ text-align:center;font-size:30px;
+ color:#55e3a2;font-weight:bold;
+ margin:20px 0;
+}
+button{
+ width:100%;padding:15px;border:0;
+ border-radius:9px;background:#e5ad35;
+ font-weight:bold;font-size:16px;
+}
+.result{
+ background:#111725;padding:15px;
+ border-radius:10px;margin-top:15px;
+ line-height:1.8;
+}
+footer{text-align:center;padding:25px;color:#aaa}
+</style>
+</head>
+<body>
+<header>
+<h1>KENALI JUDOL</h1>
+<p>Kenali risiko sebelum terlambat.</p>
+</header>
+<main>
+<div class="card">
+<h2>Simulasi Edukasi</h2>
+<p>Ini bukan situs perjudian. Semua angka merupakan poin virtual dan tidak memiliki nilai uang.</p>
+</div>
+<div class="card">
+<h2>Saldo Simulasi</h2>
+<div class="balance" id="saldo">10.000 Poin</div>
+<p>Simulasi 100 putaran dengan biaya ilustrasi 100 poin per putaran dan peluang hasil tertentu.</p>
+<button onclick="mainkan()">JALANKAN SIMULASI</button>
+<div class="result" id="hasil">
+Hasil simulasi akan muncul di sini.
+</div>
+</div>
+<div class="card">
+<h2>Pelajaran dari simulasi</h2>
+<ul>
+<li>Menang tidak selalu berarti untung.</li>
+<li>Kekalahan bisa terakumulasi.</li>
+<li>Mengejar kekalahan dapat memperburuk keadaan.</li>
+<li>Jangan gunakan uang untuk berjudi.</li>
+</ul>
+</div>
+<div class="card">
+<h2>Pesan untuk keluarga</h2>
+<p>Jangan korbankan masa depan demi harapan mendapatkan keuntungan instan.</p>
+<strong style="color:#ff7777">Judi online membawa risiko nyata.</strong>
+</div>
+</main>
+<footer>WEBSITE EDUKASI · KENALI JUDOL</footer>
+<script>
+function mainkan(){
+ let saldo=10000,menang=0;
+ for(let i=0;i<100;i++){
+  saldo-=100;
+  if(Math.random()<0.01){
+   saldo+=5000;
+   menang++;
+  }
+ }
+ document.getElementById("saldo").textContent=
+ saldo.toLocaleString("id-ID")+" Poin";
+ document.getElementById("hasil").innerHTML=
+ "Total simulasi: 100 putaran<br>"+
+ "Hasil menang: "+menang+"<br>"+
+ "Hasil tidak menang: "+(100-menang)+"<br>"+
+ "Saldo akhir: "+saldo.toLocaleString("id-ID")+
+ " poin<br><br>Ini hanya ilustrasi peluang, bukan prediksi.";
+}
+</script>
+</body>
+</html>
