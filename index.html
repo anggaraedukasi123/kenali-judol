@@ -78,6 +78,6 @@ function updatePlan(){let n=boxes.filter(b=>b.checked).length;$('count').textCon
 let stored={};try{stored=JSON.parse(localStorage.getItem(pk)||'{}')}catch(e){}boxes.forEach(b=>{b.checked=!!stored[b.dataset.i];b.onchange=updatePlan});$('goal').value=localStorage.getItem(gk)||'';updatePlan();
 $('goal').oninput=()=>{localStorage.setItem(gk,$('goal').value);$('saved').textContent='Tersimpan otomatis di browser ini.'};
 $('reset').onclick=()=>{boxes.forEach(b=>b.checked=false);updatePlan();toast('Checklist diatur ulang.')};
-$('download').onclick=()=>{let lines=['KENALI JUDOL — RENCANA AKSI','Tujuan pribadi: '+($('goal').value||'(belum diisi)'),'','Checklist:'];boxes.forEach(b=>lines.push((b.checked?'[x] ':'[ ] ')+b.parentElement.innerText.trim()));let u=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'})),a=document.createElement('a');a.href=u;a.download='rencana-aksi-kenali-judol.txt';a.click();URL.revokeObjectURL(u);toast('Rencana aksi disiapkan.')};
-Pembuat dan pengembang
-ANGGARA YOGA PRATAMA</script></body></html>
+$('download').onclick=()=>{let lines=['KENALI JUDOL — RENCANA AKSI','Tujuan pribadi: '+($('goal').value||'(belum diisi)'),'','Checklist:'];boxes.forEach(b=>lines.push((b.checked?'[x] ':'[ ] ')+b.parentElement.innerText.trim()));let u=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'})),a=document.createElement('a');a.href=u;a.download='rencana-aksi-kenali-judol.txt';a.click();URL.revokeObjectURL(u);toast('Rencana aksi disiapkan.')};</script></body></html>
+pembuat dan pengembang 
+Anggara Yoga Pratama 
