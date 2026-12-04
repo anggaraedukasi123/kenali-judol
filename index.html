@@ -36,6 +36,37 @@ footer{background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--p) 
 @media(max-width:570px){section{padding:48px 0}.hero{padding-top:42px}.visual{border-radius:22px}.to-top{right:13px;bottom:13px}}
 @media(prefers-reduced-motion:reduce){.top,.symbol,.visual:after{animation:none!important}.reveal{opacity:1;transform:none;transition:none}}
 
+
+/* Layout refinement: balanced spacing, clearer hierarchy, and calmer card rhythm */
+.wrap{width:min(1080px,90%)}
+.nav{gap:22px}.nav nav{gap:clamp(10px,1.35vw,19px)}
+nav a{font-size:.82rem;white-space:nowrap}
+.hero{grid-template-columns:minmax(0,1.08fr) minmax(300px,.92fr);gap:clamp(28px,5vw,64px);padding:72px 0 42px}
+.hero>div:first-child{max-width:620px}
+.hero h1{font-size:clamp(2.7rem,5.2vw,4.55rem);max-width:650px;line-height:1.04}
+.lead{max-width:570px;font-size:1rem;line-height:1.8}
+.visual{min-height:330px;max-width:460px;width:100%;justify-self:end}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.stat{display:flex;align-items:center;gap:15px;min-height:86px;padding:17px 20px}
+.stat strong{font-size:1.65rem;min-width:38px}
+.stat span{line-height:1.45}
+section{padding:58px 0}
+.head{align-items:flex-end;margin-bottom:25px}
+.head>div{max-width:760px}
+.head h2{max-width:720px;font-size:clamp(1.8rem,3.5vw,2.45rem);line-height:1.13}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{min-height:185px;padding:22px}
+.card p{line-height:1.7;font-size:.93rem}
+.two{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.panel{padding:23px}
+.panel h3{margin-top:0}
+.searchrow{align-items:stretch}
+footer .foot{align-items:center}
+.creator{max-width:290px;line-height:1.5}
+@media(max-width:900px){.nav nav{gap:10px}.nav nav a{font-size:.77rem}.hero{gap:28px}.visual{min-height:290px}}
+@media(max-width:760px){.nav{gap:10px}.nav nav{display:none;position:absolute;top:68px;left:5%;right:5%;padding:16px;background:var(--p);border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow);flex-direction:column;gap:5px}.nav nav.open{display:flex}.nav nav a{padding:10px 8px;font-size:.92rem}.menu{display:block}.hero{grid-template-columns:1fr;padding:48px 0 34px}.hero>div:first-child{max-width:700px}.visual{justify-self:stretch;max-width:none;min-height:260px}.stats{gap:10px}.stat{min-height:72px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.wrap{width:min(100% - 34px,480px)}.hero{padding-top:38px;gap:24px}.hero h1{font-size:clamp(2.55rem,12vw,3.35rem)}.lead{font-size:.96rem}.actions .btn{flex:1 1 100%}.visual{min-height:245px;padding:20px}.symbol{right:45px;top:55px;font-size:4.5rem}.rings{right:-55px;top:8px}.visualText{left:20px;bottom:19px;max-width:235px}.stats{grid-template-columns:1fr}.stat{padding:14px 17px}.grid,.two{grid-template-columns:1fr}.card{min-height:0;padding:19px}.panel{padding:19px}.head{display:block}.tag{display:inline-block;margin-top:10px}section{padding:44px 0}.searchrow{flex-direction:column}.foot{align-items:flex-start!important;flex-direction:column}}
+
 </style></head><body><div class="top"></div><div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
 <header><div class="wrap nav"><a class="logo" href="#home">KENALI <span>JUDOL</span></a><nav id="nav"><a href="#risiko">Risiko</a><a href="#simulasi">Simulasi</a><a href="#materi">Pusat Belajar</a><a href="#kuis">Kuis</a><a href="#aksi">Rencana Aksi</a><a href="#bantuan">Bantuan</a></nav><div class="tools"><button class="mini" id="theme" aria-label="Ganti tema">☼</button><button class="mini menu" id="menu" aria-label="Buka menu">☰</button></div></div></header>
 <main><div class="wrap hero" id="home"><div><div class="eyebrow">Pusat edukasi digital • Versi 5.0</div><h1>Kenali risikonya.<br><span>Jaga masa depan.</span></h1><p class="lead">Ruang belajar interaktif untuk memahami risiko judi online, menjaga keputusan keuangan, dan mengetahui langkah aman saat membutuhkan bantuan.</p><div class="actions"><a class="btn primary" href="#materi">Jelajahi edukasi →</a><a class="btn secondary" href="#simulasi">Buka kalkulator</a></div></div><div class="visual"><div class="rings"></div><div class="symbol">✳</div><div class="visualText"><div class="eyebrow">Pilih dengan sadar</div><b>Keputusan kecil hari ini, dampak besar esok hari.</b><span class="small muted">Pengetahuan adalah langkah awal melindungi diri.</span></div></div></div>
@@ -72,7 +103,7 @@ footer{background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--p) 
 </div><div class="actions2"><button class="btn secondary" id="reset">Atur ulang</button><button class="btn primary" id="download">Simpan rencana (.txt)</button></div></div><div class="panel"><h3>Komitmen untuk diri sendiri</h3><p class="muted">Tuliskan satu tujuan positif yang ingin kamu jaga. Catatan hanya tersimpan di browser ini.</p><label for="goal">Tujuan saya</label><input id="goal" type="text" maxlength="120" placeholder="Contoh: konsisten menabung untuk pendidikan"><p class="small muted" id="saved">Tersimpan otomatis di browser ini.</p><div class="notice" style="margin-top:17px">Tidak harus menyelesaikan semuanya sekaligus. Mulailah dari satu langkah yang paling mungkin dilakukan hari ini.</div></div></div></div></section>
 
 <section id="bantuan"><div class="wrap"><div class="head"><div><div class="eyebrow">06 / Dukungan dan bantuan</div><h2>Kamu tidak harus menghadapinya sendiri</h2><p>Dukungan orang tepercaya dan tenaga profesional dapat membantu ketika judi online mulai mengganggu kehidupan.</p></div><span class="tag">Utamakan keselamatan</span></div><div class="two"><div class="panel"><h3>Langkah yang bisa dilakukan</h3><div class="resource"><b>1. Ceritakan kepada orang tepercaya</b><p>Misalnya orang tua/wali, keluarga, guru, konselor, atau orang dewasa yang aman.</p></div><div class="resource"><b>2. Jangan mengejar kerugian</b><p>Hindari bermain lagi atau meminjam uang untuk mencoba mengembalikan uang yang hilang.</p></div><div class="resource"><b>3. Amankan akun dan keuangan</b><p>Jaga data rahasia dan minta bantuan orang tepercaya untuk mengatur batas akses bila diperlukan.</p></div><div class="resource"><b>4. Cari bantuan profesional</b><p>Dokter, psikolog, konselor, atau layanan resmi setempat dapat membantu menentukan dukungan sesuai kebutuhan.</p></div></div><div class="panel faq"><h3>Pertanyaan umum</h3><details><summary>Apakah meminta bantuan berarti lemah?</summary><p>Tidak. Meminta bantuan adalah langkah berani ketika masalah terasa sulit ditangani sendiri.</p></details><details><summary>Bagaimana jika ini terjadi pada teman?</summary><p>Dengarkan dengan tenang, hindari mempermalukan, dan dorong teman berbicara dengan orang dewasa tepercaya.</p></details><details><summary>Apakah website ini menyediakan konseling?</summary><p>Tidak. Website ini media edukasi, bukan layanan darurat, diagnosis, atau konseling profesional.</p></details><details><summary>Apa yang dilakukan jika ada ancaman langsung?</summary><p>Segera cari tempat aman dan minta bantuan orang dewasa tepercaya atau layanan darurat setempat.</p></details></div></div></div></section>
-</main><footer><div class="wrap foot"><div><b>KENALI JUDOL 4.0</b><br><span class="small">Kenali risikonya • Lindungi masa depan</span></div><div class="small">Website edukasi independen. Bukan pengganti bantuan profesional.</div><div class="small">© <span id="year"></span> KENALI JUDOL<br><strong class="creator">Dibuat dan dikembangkan oleh ANGGARA YOGA PRATAMA</strong></div></div></footer><div class="toast" id="toast" role="status"></div><button class="to-top" id="toTop" aria-label="Kembali ke atas" title="Kembali ke atas">↑</button>
+</main><footer><div class="wrap foot"><div><b>KENALI JUDOL 5.0</b><br><span class="small">Kenali risikonya • Lindungi masa depan</span></div><div class="small">Website edukasi independen. Bukan pengganti bantuan profesional.</div><div class="small">© <span id="year"></span> KENALI JUDOL<br><strong class="creator">Dibuat dan dikembangkan oleh ANGGARA YOGA PRATAMA</strong></div></div></footer><div class="toast" id="toast" role="status"></div><button class="to-top" id="toTop" aria-label="Kembali ke atas" title="Kembali ke atas">↑</button>
 <script>
 const $=x=>document.getElementById(x),fmt=n=>new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(n);
 function calculate(){let t=Math.max(0,Number($('nom').value)||0)*(Number($('period').value)||52);$('total').textContent=fmt(t);$('half').textContent=fmt(t*.5);$('third').textContent=fmt(t*.3);$('fifth').textContent=fmt(t*.2)}
