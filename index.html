@@ -1,100 +1,237 @@
 
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kenali Judol | Edukasi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>KENALI JUDOL 2.0 | Edukasi</title>
 <style>
 *{box-sizing:border-box}
 body{
- margin:0;background:#10131d;color:white;
- font-family:Arial,sans-serif;
+ margin:0;background:#101827;color:#f4f6fb;
+ font-family:Arial,sans-serif;line-height:1.6
 }
 header{
- background:#1b2233;padding:25px 15px;
- text-align:center;border-bottom:2px solid #e5ad35;
+ background:linear-gradient(135deg,#202e48,#121b2d);
+ padding:42px 20px;text-align:center;
+ border-bottom:3px solid #e9b43f
 }
-h1{color:#ffc84a}
-main{max-width:600px;margin:25px auto;padding:15px}
+header h1{color:#ffc857;font-size:36px;margin:0}
+header p{font-size:17px;color:#d8dfeb}
+main{max-width:760px;margin:25px auto;padding:0 16px}
 .card{
- background:#1b2233;padding:20px;
- border-radius:14px;margin-bottom:18px;
- border:1px solid #394258;
+ background:#1b2940;border:1px solid #394a65;
+ padding:23px;border-radius:18px;margin-bottom:18px
 }
-h2{color:#ffc84a}
-.balance{
- text-align:center;font-size:30px;
- color:#55e3a2;font-weight:bold;
- margin:20px 0;
+h2{color:#ffc857;margin-top:0}
+h3{color:#f4c96b}
+.notice{
+ background:#293951;border-left:4px solid #ffc857;
+ padding:14px;border-radius:8px
+}
+.stat{
+ text-align:center;font-size:30px;font-weight:bold;
+ color:#56dfae;margin:15px 0
+}
+input{
+ width:100%;padding:14px;border-radius:9px;
+ border:1px solid #52647e;background:#111c2d;
+ color:white;font-size:17px;margin:8px 0 15px
 }
 button{
- width:100%;padding:15px;border:0;
- border-radius:9px;background:#e5ad35;
- font-weight:bold;font-size:16px;
+ width:100%;padding:15px;border:0;border-radius:10px;
+ background:#e9b43f;color:#172033;font-size:16px;
+ font-weight:bold;cursor:pointer
 }
+button:active{opacity:.8}
 .result{
- background:#111725;padding:15px;
- border-radius:10px;margin-top:15px;
- line-height:1.8;
+ background:#111c2d;padding:18px;border-radius:12px;
+ margin-top:15px;display:none
 }
-footer{text-align:center;padding:25px;color:#aaa}
+ul{padding-left:22px}
+li{margin:9px 0}
+footer{
+ text-align:center;padding:30px 15px;
+ color:#aab5c7;font-size:13px
+}
+.tag{
+ display:inline-block;background:#344663;
+ color:#f4d58c;padding:5px 12px;
+ border-radius:20px;font-size:12px
+}
 </style>
 </head>
 <body>
+
 <header>
-<h1>KENALI JUDOL</h1>
-<p>Kenali risiko sebelum terlambat.</p>
+ <span class="tag">PUSAT EDUKASI DIGITAL</span>
+ <h1>KENALI JUDOL</h1>
+ <p>Kenali risikonya sebelum terlambat.</p>
+ <p>Belajar memahami bahaya judi online bersama keluarga.</p>
 </header>
+
 <main>
-<div class="card">
-<h2>Simulasi Edukasi</h2>
-<p>Ini bukan situs perjudian. Semua angka merupakan poin virtual dan tidak memiliki nilai uang.</p>
-</div>
-<div class="card">
-<h2>Saldo Simulasi</h2>
-<div class="balance" id="saldo">10.000 Poin</div>
-<p>Simulasi 100 putaran dengan biaya ilustrasi 100 poin per putaran dan peluang hasil tertentu.</p>
-<button onclick="mainkan()">JALANKAN SIMULASI</button>
-<div class="result" id="hasil">
-Hasil simulasi akan muncul di sini.
-</div>
-</div>
-<div class="card">
-<h2>Pelajaran dari simulasi</h2>
-<ul>
-<li>Menang tidak selalu berarti untung.</li>
-<li>Kekalahan bisa terakumulasi.</li>
-<li>Mengejar kekalahan dapat memperburuk keadaan.</li>
-<li>Jangan gunakan uang untuk berjudi.</li>
-</ul>
-</div>
-<div class="card">
-<h2>Pesan untuk keluarga</h2>
-<p>Jangan korbankan masa depan demi harapan mendapatkan keuntungan instan.</p>
-<strong style="color:#ff7777">Judi online membawa risiko nyata.</strong>
-</div>
+
+<section class="card">
+ <h2>Selamat Datang</h2>
+ <p>
+ Website ini dibuat untuk membantu masyarakat memahami
+ risiko judi online, dampak finansial, dan bahayanya
+ terhadap kehidupan sehari-hari.
+ </p>
+ <div class="notice">
+ <strong>Catatan:</strong> Ini merupakan website edukasi.
+ Tidak ada taruhan, deposit, hadiah, atau transaksi uang.
+ </div>
+</section>
+
+<section class="card">
+ <h2>01. Memahami Bahaya Judi Online</h2>
+ <p>
+ Judi online dapat menimbulkan kerugian finansial,
+ mengganggu aktivitas, merusak hubungan keluarga,
+ dan membuat seseorang kesulitan mengendalikan kebiasaannya.
+ </p>
+ <h3>Mengapa berbahaya?</h3>
+ <ul>
+  <li>Berisiko kehilangan uang.</li>
+  <li>Dapat menimbulkan masalah utang.</li>
+  <li>Mengganggu pekerjaan dan pendidikan.</li>
+  <li>Menimbulkan konflik dengan keluarga.</li>
+  <li>Dapat berkembang menjadi perilaku kompulsif.</li>
+ </ul>
+</section>
+
+<section class="card">
+ <h2>02. Kalkulator Dampak Finansial</h2>
+ <p>
+ Masukkan angka ilustrasi pengeluaran yang berisiko
+ terbuang. Kalkulator ini hanya menghitung dampak
+ finansial hipotetis, bukan simulasi perjudian.
+ </p>
+
+ <label>Ilustrasi pengeluaran per hari (Rp)</label>
+ <input id="daily" type="number" min="0"
+ placeholder="Contoh: 20000">
+
+ <label>Jumlah hari</label>
+ <input id="days" type="number" min="1"
+ max="3650" placeholder="Contoh: 30">
+
+ <button onclick="calculate()">HITUNG DAMPAK</button>
+
+ <div class="result" id="result">
+  <h3>Hasil Perhitungan Ilustrasi</h3>
+  <div class="stat" id="total">Rp0</div>
+  <p id="detail"></p>
+  <p class="notice">
+   Bayangkan jika uang tersebut digunakan untuk
+   pendidikan, kebutuhan keluarga, atau tabungan.
+  </p>
+ </div>
+</section>
+
+<section class="card">
+ <h2>03. Memahami Peluang dan Risiko</h2>
+ <h3>Kesalahan berpikir yang sering terjadi</h3>
+ <ul>
+  <li><strong>Ilusi kemenangan:</strong> menganggap kemenangan sebelumnya menjamin hasil berikutnya.</li>
+  <li><strong>Hampir menang:</strong> merasa hasil yang hampir berhasil berarti kemenangan sudah dekat.</li>
+  <li><strong>Mengejar kerugian:</strong> mencoba mengembalikan uang yang sudah hilang.</li>
+  <li><strong>Keyakinan palsu:</strong> menganggap hasil acak bisa dipastikan dengan pola tertentu.</li>
+ </ul>
+ <div class="notice">
+  Hasil sebelumnya tidak menjamin hasil berikutnya.
+  Jangan menganggap perjudian sebagai sumber penghasilan.
+ </div>
+</section>
+
+<section class="card">
+ <h2>04. Kenali Tanda-Tanda Bahaya</h2>
+ <p>Perhatikan beberapa perubahan perilaku berikut:</p>
+ <ul>
+  <li>Sering memikirkan aktivitas perjudian.</li>
+  <li>Menggunakan uang kebutuhan untuk berjudi.</li>
+  <li>Menyembunyikan aktivitas atau pengeluaran.</li>
+  <li>Kesulitan berhenti meskipun sudah mengalami kerugian.</li>
+  <li>Mengabaikan keluarga, pendidikan, atau pekerjaan.</li>
+ </ul>
+ <p>
+ Jika beberapa tanda ini muncul, jangan menghakimi.
+ Ajak orang tersebut berbicara dan cari bantuan.
+ </p>
+</section>
+
+<section class="card">
+ <h2>05. Panduan untuk Keluarga</h2>
+ <h3>Bagaimana cara membantu?</h3>
+ <ol>
+  <li>Bicaralah dengan tenang dan tanpa mempermalukan.</li>
+  <li>Dengarkan masalah yang sedang dihadapi.</li>
+  <li>Jangan memberikan uang untuk menutup kerugian perjudian.</li>
+  <li>Bantu membatasi akses ke situs dan aplikasi perjudian.</li>
+  <li>Dorong untuk mencari bantuan profesional jika diperlukan.</li>
+ </ol>
+ <div class="notice">
+  Dukungan keluarga dan lingkungan yang sehat dapat
+  membantu seseorang memulai perubahan.
+ </div>
+</section>
+
+<section class="card">
+ <h2>06. Ingat Sebelum Terlambat</h2>
+ <div class="stat">Masa depan lebih berharga.</div>
+ <p>
+ Tidak ada jaminan keuntungan dari perjudian.
+ Jangan mempertaruhkan kebutuhan, pendidikan,
+ hubungan keluarga, dan masa depan.
+ </p>
+ <p><strong>Pilih kehidupan yang lebih sehat dan produktif.</strong></p>
+</section>
+
+<section class="card">
+ <h2>Tentang Website</h2>
+ <p><strong>KENALI JUDOL 2.0</strong></p>
+ <p>Proyek edukasi mandiri untuk meningkatkan
+ kesadaran masyarakat terhadap bahaya judi online.</p>
+ <span class="tag">EDUKASI • KESADARAN • PENCEGAHAN</span>
+</section>
+
 </main>
-<footer>WEBSITE EDUKASI · KENALI JUDOL</footer>
+
+<footer>
+ KENALI JUDOL 2.0<br>
+ Website edukasi, bukan situs perjudian.<br>
+ © 2026
+</footer>
+
 <script>
-function mainkan(){
- let saldo=10000,menang=0;
- for(let i=0;i<100;i++){
-  saldo-=100;
-  if(Math.random()<0.01){
-   saldo+=5000;
-   menang++;
-  }
+function calculate(){
+ const daily=Number(document.getElementById("daily").value);
+ const days=Number(document.getElementById("days").value);
+
+ if(!Number.isFinite(daily)||!Number.isFinite(days)||
+ daily<=0||days<=0||days>3650){
+  alert("Masukkan angka yang valid.");
+  return;
  }
- document.getElementById("saldo").textContent=
- saldo.toLocaleString("id-ID")+" Poin";
- document.getElementById("hasil").innerHTML=
- "Total simulasi: 100 putaran<br>"+
- "Hasil menang: "+menang+"<br>"+
- "Hasil tidak menang: "+(100-menang)+"<br>"+
- "Saldo akhir: "+saldo.toLocaleString("id-ID")+
- " poin<br><br>Ini hanya ilustrasi peluang, bukan prediksi.";
+
+ const total=daily*days;
+
+ document.getElementById("total").textContent=
+ "Rp"+total.toLocaleString("id-ID");
+
+ document.getElementById("detail").textContent=
+ "Ilustrasi Rp"+daily.toLocaleString("id-ID")+
+ " per hari selama "+days+
+ " hari menghasilkan total Rp"+
+ total.toLocaleString("id-ID")+".";
+
+ document.getElementById("result").style.display="block";
 }
 </script>
+
 </body>
 </html>
