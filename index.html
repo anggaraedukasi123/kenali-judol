@@ -2,472 +2,152 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101827">
-<title>KENALI JUDOL 2.0 | Edukasi</title>
-<style>
-*{box-sizing:border-box}
-body{
- margin:0;background:#101827;color:#f4f6fb;
- font-family:Arial,sans-serif;line-height:1.6
-}
-header{
- background:linear-gradient(135deg,#202e48,#121b2d);
- padding:42px 20px;text-align:center;
- border-bottom:3px solid #e9b43f
-}
-header h1{color:#ffc857;font-size:36px;margin:0}
-header p{font-size:17px;color:#d8dfeb}
-main{max-width:760px;margin:25px auto;padding:0 16px}
-.card{
- background:#1b2940;border:1px solid #394a65;
- padding:23px;border-radius:18px;margin-bottom:18px
-}
-h2{color:#ffc857;margin-top:0}
-h3{color:#f4c96b}
-.notice{
- background:#293951;border-left:4px solid #ffc857;
- padding:14px;border-radius:8px
-}
-.stat{
- text-align:center;font-size:30px;font-weight:bold;
- color:#56dfae;margin:15px 0
-}
-input{
- width:100%;padding:14px;border-radius:9px;
- border:1px solid #52647e;background:#111c2d;
- color:white;font-size:17px;margin:8px 0 15px
-}
-button{
- width:100%;padding:15px;border:0;border-radius:10px;
- background:#e9b43f;color:#172033;font-size:16px;
- font-weight:bold;cursor:pointer
-}
-button:active{opacity:.8}
-.result{
- background:#111c2d;padding:18px;border-radius:12px;
- margin-top:15px;display:none
-}
-ul{padding-left:22px}
-li{margin:9px 0}
-footer{
- text-align:center;padding:30px 15px;
- color:#aab5c7;font-size:13px
-}
-.tag{
- display:inline-block;background:#344663;
- color:#f4d58c;padding:5px 12px;
- border-radius:20px;font-size:12px
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="KENALI JUDOL — edukasi, simulasi keuangan, dan panduan mencari bantuan terkait judi online.">
+  <title>KENALI JUDOL — Kenali Risikonya, Lindungi Masa Depan</title>
+  <style>
+    :root{--bg:#071426;--panel:#10233b;--panel2:#132b47;--text:#edf5ff;--muted:#a9bad0;--cyan:#48d6d0;--blue:#6d9cff;--line:#29415d;--warn:#ffcc70}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#163456 0,transparent 32%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit}button,input{font:inherit}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#071426eF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}.brand{font-weight:900;letter-spacing:1.4px}.brand span{color:var(--cyan)}
+    nav{display:flex;gap:18px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--muted);font-size:.92rem}nav a:hover{color:var(--cyan)}
+    .hero{padding:76px 0 54px;display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center}
+    .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.4rem,6vw,4.8rem);line-height:1.04;margin:12px 0 20px;letter-spacing:-2px}
+    h1 em{font-style:normal;color:var(--cyan)}.lead{color:var(--muted);max-width:650px;font-size:1.08rem}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:12px;border:1px solid var(--line);text-decoration:none;font-weight:750;cursor:pointer}
+    .primary{background:var(--cyan);color:#06202b;border-color:var(--cyan)}.secondary{background:transparent;color:var(--text)}.btn:hover{transform:translateY(-1px)}
+    .hero-card{background:linear-gradient(145deg,#173858,#0c1d32);border:1px solid #315170;border-radius:24px;padding:26px;box-shadow:0 22px 70px #0005}
+    .orb{width:76px;height:76px;border-radius:24px;display:grid;place-items:center;background:#48d6d022;color:var(--cyan);font-size:2rem;margin-bottom:16px}
+    .hero-card h2{margin:0 0 8px}.hero-card p{color:var(--muted);margin:0}
+    section{padding:48px 0}.section-head{max-width:700px;margin-bottom:24px}.section-head h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:6px 0}.section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:22px}
+    .card .icon{font-size:1.6rem}.card h3{margin:10px 0 6px}.card p{color:var(--muted);margin:0}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px}
+    label{display:block;color:var(--muted);font-size:.92rem;margin:14px 0 6px}input[type=number]{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#08182b;color:var(--text)}
+    .result{background:#071a2b;border:1px dashed #3d657f;border-radius:14px;padding:18px;margin-top:16px}.result strong{display:block;font-size:clamp(1.5rem,4vw,2.2rem);color:var(--cyan);overflow-wrap:anywhere}
+    .note{font-size:.88rem;color:var(--muted)}.bar{height:12px;border-radius:20px;background:#243b55;overflow:hidden;margin:12px 0}.bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));transition:width .3s}
+    .quiz-q{font-weight:750;font-size:1.08rem}.choices{display:grid;gap:9px;margin:16px 0}.choice{background:#0a1b30;border:1px solid var(--line);border-radius:11px;padding:12px;text-align:left;color:var(--text);cursor:pointer}.choice:hover{border-color:var(--cyan)}.choice:disabled{cursor:default;opacity:.8}
+    #quizFeedback{min-height:28px;color:var(--cyan);font-weight:700}.steps{counter-reset:step;display:grid;gap:12px}.step{display:flex;gap:14px;background:#0a1b30;border:1px solid var(--line);border-radius:14px;padding:15px}.step:before{counter-increment:step;content:counter(step);flex:0 0 32px;height:32px;border-radius:10px;background:#48d6d022;color:var(--cyan);display:grid;place-items:center;font-weight:900}
+    .callout{border-left:4px solid var(--warn);background:#2b281f;padding:16px 18px;border-radius:0 12px 12px 0;color:#f7e6c4}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}.footer-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:800px){.hero,.split{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}}
+    @media(max-width:520px){.grid{grid-template-columns:1fr}.hero{padding-top:48px}section{padding:36px 0}h1{letter-spacing:-1px}}
+  </style>
 </head>
 <body>
-
 <header>
- <span class="tag">PUSAT EDUKASI DIGITAL</span>
- <h1>KENALI JUDOL</h1>
- <p>Kenali risikonya sebelum terlambat.</p>
- <p>Belajar memahami bahaya judi online bersama keluarga.</p>
+  <div class="wrap nav">
+    <a class="brand" href="#beranda" aria-label="Kenali Judol beranda">KENALI <span>JUDOL</span></a>
+    <nav aria-label="Navigasi utama">
+      <a href="#risiko">Kenali Risiko</a><a href="#simulasi">Simulasi</a><a href="#kuis">Kuis</a><a href="#bantuan">Bantuan</a>
+    </nav>
+  </div>
 </header>
-
 <main>
+  <div class="wrap hero" id="beranda">
+    <div>
+      <div class="eyebrow">Edukasi digital • Versi 3.0</div>
+      <h1>Kenali risikonya.<br><em>Lindungi masa depan.</em></h1>
+      <p class="lead">Judi online bukan jalan pintas untuk mendapatkan penghasilan. Kenali cara kerjanya, pahami risikonya, dan ambil keputusan yang melindungi diri serta orang-orang di sekitar kita.</p>
+      <div class="actions"><a class="btn primary" href="#risiko">Mulai belajar</a><a class="btn secondary" href="#simulasi">Coba simulasi keuangan</a></div>
+    </div>
+    <aside class="hero-card">
+      <div class="orb">✦</div>
+      <h2>Keputusan hari ini berpengaruh pada hari esok.</h2>
+      <p>Berhenti sejenak, pikirkan risikonya, dan pilih langkah yang lebih aman untuk masa depan.</p>
+    </aside>
+  </div>
 
-<section class="card">
- <h2>Selamat Datang</h2>
- <p>
- Website ini dibuat untuk membantu masyarakat memahami
- risiko judi online, dampak finansial, dan bahayanya
- terhadap kehidupan sehari-hari.
- </p>
- <div class="notice">
- <strong>Catatan:</strong> Ini merupakan website edukasi.
- Tidak ada taruhan, deposit, hadiah, atau transaksi uang.
- </div>
-</section>
+  <section id="risiko"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">01 / Pahami dampaknya</div><h2>Kenali risiko judi online</h2><p>Dampaknya dapat meluas, bukan hanya soal uang.</p></div>
+    <div class="grid">
+      <article class="card"><div class="icon">💸</div><h3>Keuangan</h3><p>Pengeluaran bisa terus bertambah, tabungan terkuras, dan kebutuhan penting terabaikan.</p></article>
+      <article class="card"><div class="icon">🧠</div><h3>Kesehatan mental</h3><p>Tekanan, rasa cemas, dan kesulitan mengendalikan kebiasaan dapat mengganggu keseharian.</p></article>
+      <article class="card"><div class="icon">👥</div><h3>Hubungan sosial</h3><p>Masalah keuangan dan hilangnya kepercayaan dapat memengaruhi hubungan dengan keluarga maupun teman.</p></article>
+    </div>
+  </div></section>
 
-<section class="card">
- <h2>01. Memahami Bahaya Judi Online</h2>
- <p>
- Judi online dapat menimbulkan kerugian finansial,
- mengganggu aktivitas, merusak hubungan keluarga,
- dan membuat seseorang kesulitan mengendalikan kebiasaannya.
- </p>
- <h3>Mengapa berbahaya?</h3>
- <ul>
-  <li>Berisiko kehilangan uang.</li>
-  <li>Dapat menimbulkan masalah utang.</li>
-  <li>Mengganggu pekerjaan dan pendidikan.</li>
-  <li>Menimbulkan konflik dengan keluarga.</li>
-  <li>Dapat berkembang menjadi perilaku kompulsif.</li>
- </ul>
-</section>
+  <section id="simulasi"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">02 / Simulasi interaktif</div><h2>Bayangkan nilai uang dari waktu ke waktu</h2><p>Masukkan nominal ilustrasi untuk melihat jumlah uang yang dapat dialihkan ke kebutuhan atau tabungan. Ini bukan prediksi kerugian seseorang.</p></div>
+    <div class="split">
+      <div class="panel">
+        <label for="amount">Nominal pengeluaran per minggu (Rp)</label><input id="amount" type="number" min="0" step="1000" value="50000">
+        <label for="weeks">Periode (minggu)</label><input id="weeks" type="number" min="1" max="520" value="52">
+        <div class="result"><span class="note">Total nominal dalam periode tersebut</span><strong id="total">Rp2.600.000</strong><span class="note">Ilustrasi jika nominal itu dialihkan untuk kebutuhan atau tabungan.</span></div>
+      </div>
+      <div class="panel">
+        <h3>Alokasi yang bisa dipertimbangkan</h3><p class="note">Contoh pembagian dari total nominal simulasi, bukan aturan keuangan.</p>
+        <div><div style="display:flex;justify-content:space-between"><span>Kebutuhan penting · 50%</span><b id="needs">Rp1.300.000</b></div><div class="bar"><span style="width:50%"></span></div></div>
+        <div><div style="display:flex;justify-content:space-between"><span>Tabungan · 30%</span><b id="savings">Rp780.000</b></div><div class="bar"><span style="width:30%"></span></div></div>
+        <div><div style="display:flex;justify-content:space-between"><span>Pengembangan diri · 20%</span><b id="growth">Rp520.000</b></div><div class="bar"><span style="width:20%"></span></div></div>
+      </div>
+    </div>
+  </div></section>
 
-<section class="card">
- <h2>02. Kalkulator Dampak Finansial</h2>
- <p>
- Masukkan angka ilustrasi pengeluaran yang berisiko
- terbuang. Kalkulator ini hanya menghitung dampak
- finansial hipotetis, bukan simulasi perjudian.
- </p>
+  <section id="kuis"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">03 / Uji pemahaman</div><h2>Kuis singkat</h2><p>Pilih jawaban yang paling tepat. Ada tiga pertanyaan untuk menguji pemahamanmu.</p></div>
+    <div class="panel">
+      <div class="note" id="quizProgress">Pertanyaan 1 dari 3</div><div class="bar"><span id="quizBar" style="width:33%"></span></div>
+      <div class="quiz-q" id="question">Apakah judi online dapat dijadikan sumber penghasilan yang pasti?</div>
+      <div class="choices" id="choices"></div><div id="quizFeedback" aria-live="polite"></div>
+      <button class="btn secondary" id="nextQuestion" type="button" style="display:none">Pertanyaan berikutnya</button>
+    </div>
+  </div></section>
 
- <label>Ilustrasi pengeluaran per hari (Rp)</label>
- <input id="daily" type="number" min="0"
- placeholder="Contoh: 20000">
-
- <label>Jumlah hari</label>
- <input id="days" type="number" min="1"
- max="3650" placeholder="Contoh: 30">
-
- <button onclick="calculate()">HITUNG DAMPAK</button>
-
- <div class="result" id="result">
-  <h3>Hasil Perhitungan Ilustrasi</h3>
-  <div class="stat" id="total">Rp0</div>
-  <p id="detail"></p>
-  <p class="notice">
-   Bayangkan jika uang tersebut digunakan untuk
-   pendidikan, kebutuhan keluarga, atau tabungan.
-  </p>
- </div>
-</section>
-
-<section class="card">
- <h2>03. Memahami Peluang dan Risiko</h2>
- <h3>Kesalahan berpikir yang sering terjadi</h3>
- <ul>
-  <li><strong>Ilusi kemenangan:</strong> menganggap kemenangan sebelumnya menjamin hasil berikutnya.</li>
-  <li><strong>Hampir menang:</strong> merasa hasil yang hampir berhasil berarti kemenangan sudah dekat.</li>
-  <li><strong>Mengejar kerugian:</strong> mencoba mengembalikan uang yang sudah hilang.</li>
-  <li><strong>Keyakinan palsu:</strong> menganggap hasil acak bisa dipastikan dengan pola tertentu.</li>
- </ul>
- <div class="notice">
-  Hasil sebelumnya tidak menjamin hasil berikutnya.
-  Jangan menganggap perjudian sebagai sumber penghasilan.
- </div>
-</section>
-
-<section class="card">
- <h2>04. Kenali Tanda-Tanda Bahaya</h2>
- <p>Perhatikan beberapa perubahan perilaku berikut:</p>
- <ul>
-  <li>Sering memikirkan aktivitas perjudian.</li>
-  <li>Menggunakan uang kebutuhan untuk berjudi.</li>
-  <li>Menyembunyikan aktivitas atau pengeluaran.</li>
-  <li>Kesulitan berhenti meskipun sudah mengalami kerugian.</li>
-  <li>Mengabaikan keluarga, pendidikan, atau pekerjaan.</li>
- </ul>
- <p>
- Jika beberapa tanda ini muncul, jangan menghakimi.
- Ajak orang tersebut berbicara dan cari bantuan.
- </p>
-</section>
-
-<section class="card">
- <h2>05. Panduan untuk Keluarga</h2>
- <h3>Bagaimana cara membantu?</h3>
- <ol>
-  <li>Bicaralah dengan tenang dan tanpa mempermalukan.</li>
-  <li>Dengarkan masalah yang sedang dihadapi.</li>
-  <li>Jangan memberikan uang untuk menutup kerugian perjudian.</li>
-  <li>Bantu membatasi akses ke situs dan aplikasi perjudian.</li>
-  <li>Dorong untuk mencari bantuan profesional jika diperlukan.</li>
- </ol>
- <div class="notice">
-  Dukungan keluarga dan lingkungan yang sehat dapat
-  membantu seseorang memulai perubahan.
- </div>
-</section>
-
-<section class="card">
- <h2>06. Ingat Sebelum Terlambat</h2>
- <div class="stat">Masa depan lebih berharga.</div>
- <p>
- Tidak ada jaminan keuntungan dari perjudian.
- Jangan mempertaruhkan kebutuhan, pendidikan,
- hubungan keluarga, dan masa depan.
- </p>
- <p><strong>Pilih kehidupan yang lebih sehat dan produktif.</strong></p>
-</section>
-
-<section class="card">
- <h2>Tentang Website</h2>
- <p><strong>KENALI JUDOL 2.0</strong></p>
- <p>Proyek edukasi mandiri untuk meningkatkan
- kesadaran masyarakat terhadap bahaya judi online.</p>
- <span class="tag">EDUKASI • KESADARAN • PENCEGAHAN</span>
-</section>
-
+  <section id="bantuan"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">04 / Ambil langkah aman</div><h2>Jika kamu atau orang terdekat terdampak</h2><p>Meminta bantuan adalah langkah yang wajar. Tidak perlu menghadapi masalah sendirian.</p></div>
+    <div class="split">
+      <div class="steps">
+        <div class="step">Bicarakan situasinya dengan orang dewasa tepercaya, keluarga, guru, atau konselor.</div>
+        <div class="step">Hentikan akses dan paparan pemicu sejauh yang aman; minta bantuan orang tepercaya untuk mengatur batas digital.</div>
+        <div class="step">Catat kebutuhan keuangan yang mendesak dan susun langkah kecil untuk menanganinya.</div>
+        <div class="step">Jika ada tekanan, ancaman, atau masalah hukum/keuangan, cari bantuan dari layanan resmi yang relevan.</div>
+      </div>
+      <div class="panel">
+        <h3>Ingat hal ini</h3><p>Jangan mencoba mengejar uang yang sudah hilang dengan bermain lagi atau meminjam uang untuk berjudi. Tidak ada strategi yang menjamin kemenangan.</p>
+        <div class="callout"><b>Butuh bantuan segera?</b><br>Hubungi orang dewasa tepercaya di sekitarmu. Jika ada bahaya langsung, hubungi layanan darurat setempat.</div>
+      </div>
+    </div>
+  </div></section>
 </main>
-
-<footer>
- KENALI JUDOL 2.0<br>
- Website edukasi, bukan situs perjudian.<br>
- © 2026
-</footer>
-
+<footer><div class="wrap footer-row"><span><b>KENALI JUDOL 3.0</b> · Website edukasi masyarakat</span><span>Konten edukasi, bukan layanan konseling atau nasihat keuangan.</span></div></footer>
 <script>
-function calculate(){
- const daily=Number(document.getElementById("daily").value);
- const days=Number(document.getElementById("days").value);
+  const rupiah = n => new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(n);
+  const amount = document.getElementById('amount'), weeks = document.getElementById('weeks');
+  function updateCalc(){
+    const a=Math.max(0,Number(amount.value)||0), w=Math.min(520,Math.max(1,Number(weeks.value)||1)), total=a*w;
+    document.getElementById('total').textContent=rupiah(total);
+    document.getElementById('needs').textContent=rupiah(total*.5);
+    document.getElementById('savings').textContent=rupiah(total*.3);
+    document.getElementById('growth').textContent=rupiah(total*.2);
+  }
+  amount.addEventListener('input',updateCalc);weeks.addEventListener('input',updateCalc);updateCalc();
 
- if(!Number.isFinite(daily)||!Number.isFinite(days)||
- daily<=0||days<=0||days>3650){
-  alert("Masukkan angka yang valid.");
-  return;
- }
-
- const total=daily*days;
-
- document.getElementById("total").textContent=
- "Rp"+total.toLocaleString("id-ID");
-
- document.getElementById("detail").textContent=
- "Ilustrasi Rp"+daily.toLocaleString("id-ID")+
- " per hari selama "+days+
- " hari menghasilkan total Rp"+
- total.toLocaleString("id-ID")+".";
-
- document.getElementById("result").style.display="block";
-}
+  const quiz=[
+    {q:'Apakah judi online dapat dijadikan sumber penghasilan yang pasti?',a:['Ya, jika punya strategi khusus.','Tidak. Hasilnya tidak pasti dan berisiko menimbulkan kerugian.','Ya, jika bermain setiap hari.'],correct:1,why:'Benar. Tidak ada strategi yang menjamin kemenangan atau penghasilan.'},
+    {q:'Apa langkah yang lebih aman ketika ingin mengejar uang yang sudah hilang?',a:['Berhenti dan cari dukungan.','Meminjam uang untuk bermain lagi.','Menaikkan jumlah taruhan.'],correct:0,why:'Tepat. Mengejar kerugian dapat memperbesar masalah; berhenti dan cari dukungan lebih aman.'},
+    {q:'Siapa yang bisa diajak bicara ketika kebiasaan berjudi mulai mengganggu?',a:['Tidak perlu cerita kepada siapa pun.','Orang dewasa tepercaya atau tenaga profesional.','Akun promosi judi.'],correct:1,why:'Benar. Dukungan dari orang tepercaya atau profesional dapat membantu.'}
+  ];
+  let index=0,score=0,answered=false;
+  const qEl=document.getElementById('question'),choices=document.getElementById('choices'),feedback=document.getElementById('quizFeedback'),next=document.getElementById('nextQuestion');
+  function showQuestion(){
+    answered=false;const item=quiz[index];qEl.textContent=item.q;choices.innerHTML='';feedback.textContent='';next.style.display='none';
+    document.getElementById('quizProgress').textContent=`Pertanyaan ${index+1} dari ${quiz.length}`;
+    document.getElementById('quizBar').style.width=((index+1)/quiz.length*100)+'%';
+    item.a.forEach((answer,i)=>{const b=document.createElement('button');b.className='choice';b.type='button';b.textContent=answer;b.addEventListener('click',()=>choose(i));choices.appendChild(b)});
+  }
+  function choose(i){
+    if(answered)return;answered=true;const item=quiz[index];if(i===item.correct)score++;
+    [...choices.children].forEach((b,n)=>{b.disabled=true;if(n===item.correct)b.style.borderColor='var(--cyan)'});
+    feedback.textContent=(i===item.correct?'✓ ':'Belum tepat. ')+item.why;
+    next.textContent=index===quiz.length-1?'Lihat hasil':'Pertanyaan berikutnya';next.style.display='inline-flex';
+  }
+  next.addEventListener('click',()=>{if(index<quiz.length-1){index++;showQuestion()}else{qEl.textContent=`Hasil kuis: ${score} dari ${quiz.length}`;choices.innerHTML='';feedback.textContent='Terima kasih sudah belajar. Bagikan pengetahuan ini dengan cara yang positif.';next.textContent='Ulangi kuis';next.onclick=()=>{index=0;score=0;next.onclick=null;showQuestion()}}});
+  showQuestion();
 </script>
-
-</body>
-</html>
-
-
-<!DOCTYPE html>
-<html lang="id">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101827">
-<title>KENALI JUDOL 2.0 | Edukasi</title>
-<style>
-*{box-sizing:border-box}
-body{
- margin:0;background:#101827;color:#f4f6fb;
- font-family:Arial,sans-serif;line-height:1.6
-}
-header{
- background:linear-gradient(135deg,#202e48,#121b2d);
- padding:42px 20px;text-align:center;
- border-bottom:3px solid #e9b43f
-}
-header h1{color:#ffc857;font-size:36px;margin:0}
-header p{font-size:17px;color:#d8dfeb}
-main{max-width:760px;margin:25px auto;padding:0 16px}
-.card{
- background:#1b2940;border:1px solid #394a65;
- padding:23px;border-radius:18px;margin-bottom:18px
-}
-h2{color:#ffc857;margin-top:0}
-h3{color:#f4c96b}
-.notice{
- background:#293951;border-left:4px solid #ffc857;
- padding:14px;border-radius:8px
-}
-.stat{
- text-align:center;font-size:30px;font-weight:bold;
- color:#56dfae;margin:15px 0
-}
-input{
- width:100%;padding:14px;border-radius:9px;
- border:1px solid #52647e;background:#111c2d;
- color:white;font-size:17px;margin:8px 0 15px
-}
-button{
- width:100%;padding:15px;border:0;border-radius:10px;
- background:#e9b43f;color:#172033;font-size:16px;
- font-weight:bold;cursor:pointer
-}
-button:active{opacity:.8}
-.result{
- background:#111c2d;padding:18px;border-radius:12px;
- margin-top:15px;display:none
-}
-ul{padding-left:22px}
-li{margin:9px 0}
-footer{
- text-align:center;padding:30px 15px;
- color:#aab5c7;font-size:13px
-}
-.tag{
- display:inline-block;background:#344663;
- color:#f4d58c;padding:5px 12px;
- border-radius:20px;font-size:12px
-}
-</style>
-</head>
-<body>
-
-<header>
- <span class="tag">PUSAT EDUKASI DIGITAL</span>
- <h1>KENALI JUDOL</h1>
- <p>Kenali risikonya sebelum terlambat.</p>
- <p>Belajar memahami bahaya judi online bersama keluarga.</p>
-</header>
-
-<main>
-
-<section class="card">
- <h2>Selamat Datang</h2>
- <p>
- Website ini dibuat untuk membantu masyarakat memahami
- risiko judi online, dampak finansial, dan bahayanya
- terhadap kehidupan sehari-hari.
- </p>
- <div class="notice">
- <strong>Catatan:</strong> Ini merupakan website edukasi.
- Tidak ada taruhan, deposit, hadiah, atau transaksi uang.
- </div>
-</section>
-
-<section class="card">
- <h2>01. Memahami Bahaya Judi Online</h2>
- <p>
- Judi online dapat menimbulkan kerugian finansial,
- mengganggu aktivitas, merusak hubungan keluarga,
- dan membuat seseorang kesulitan mengendalikan kebiasaannya.
- </p>
- <h3>Mengapa berbahaya?</h3>
- <ul>
-  <li>Berisiko kehilangan uang.</li>
-  <li>Dapat menimbulkan masalah utang.</li>
-  <li>Mengganggu pekerjaan dan pendidikan.</li>
-  <li>Menimbulkan konflik dengan keluarga.</li>
-  <li>Dapat berkembang menjadi perilaku kompulsif.</li>
- </ul>
-</section>
-
-<section class="card">
- <h2>02. Kalkulator Dampak Finansial</h2>
- <p>
- Masukkan angka ilustrasi pengeluaran yang berisiko
- terbuang. Kalkulator ini hanya menghitung dampak
- finansial hipotetis, bukan simulasi perjudian.
- </p>
-
- <label>Ilustrasi pengeluaran per hari (Rp)</label>
- <input id="daily" type="number" min="0"
- placeholder="Contoh: 20000">
-
- <label>Jumlah hari</label>
- <input id="days" type="number" min="1"
- max="3650" placeholder="Contoh: 30">
-
- <button onclick="calculate()">HITUNG DAMPAK</button>
-
- <div class="result" id="result">
-  <h3>Hasil Perhitungan Ilustrasi</h3>
-  <div class="stat" id="total">Rp0</div>
-  <p id="detail"></p>
-  <p class="notice">
-   Bayangkan jika uang tersebut digunakan untuk
-   pendidikan, kebutuhan keluarga, atau tabungan.
-  </p>
- </div>
-</section>
-
-<section class="card">
- <h2>03. Memahami Peluang dan Risiko</h2>
- <h3>Kesalahan berpikir yang sering terjadi</h3>
- <ul>
-  <li><strong>Ilusi kemenangan:</strong> menganggap kemenangan sebelumnya menjamin hasil berikutnya.</li>
-  <li><strong>Hampir menang:</strong> merasa hasil yang hampir berhasil berarti kemenangan sudah dekat.</li>
-  <li><strong>Mengejar kerugian:</strong> mencoba mengembalikan uang yang sudah hilang.</li>
-  <li><strong>Keyakinan palsu:</strong> menganggap hasil acak bisa dipastikan dengan pola tertentu.</li>
- </ul>
- <div class="notice">
-  Hasil sebelumnya tidak menjamin hasil berikutnya.
-  Jangan menganggap perjudian sebagai sumber penghasilan.
- </div>
-</section>
-
-<section class="card">
- <h2>04. Kenali Tanda-Tanda Bahaya</h2>
- <p>Perhatikan beberapa perubahan perilaku berikut:</p>
- <ul>
-  <li>Sering memikirkan aktivitas perjudian.</li>
-  <li>Menggunakan uang kebutuhan untuk berjudi.</li>
-  <li>Menyembunyikan aktivitas atau pengeluaran.</li>
-  <li>Kesulitan berhenti meskipun sudah mengalami kerugian.</li>
-  <li>Mengabaikan keluarga, pendidikan, atau pekerjaan.</li>
- </ul>
- <p>
- Jika beberapa tanda ini muncul, jangan menghakimi.
- Ajak orang tersebut berbicara dan cari bantuan.
- </p>
-</section>
-
-<section class="card">
- <h2>05. Panduan untuk Keluarga</h2>
- <h3>Bagaimana cara membantu?</h3>
- <ol>
-  <li>Bicaralah dengan tenang dan tanpa mempermalukan.</li>
-  <li>Dengarkan masalah yang sedang dihadapi.</li>
-  <li>Jangan memberikan uang untuk menutup kerugian perjudian.</li>
-  <li>Bantu membatasi akses ke situs dan aplikasi perjudian.</li>
-  <li>Dorong untuk mencari bantuan profesional jika diperlukan.</li>
- </ol>
- <div class="notice">
-  Dukungan keluarga dan lingkungan yang sehat dapat
-  membantu seseorang memulai perubahan.
- </div>
-</section>
-
-<section class="card">
- <h2>06. Ingat Sebelum Terlambat</h2>
- <div class="stat">Masa depan lebih berharga.</div>
- <p>
- Tidak ada jaminan keuntungan dari perjudian.
- Jangan mempertaruhkan kebutuhan, pendidikan,
- hubungan keluarga, dan masa depan.
- </p>
- <p><strong>Pilih kehidupan yang lebih sehat dan produktif.</strong></p>
-</section>
-
-<section class="card">
- <h2>Tentang Website</h2>
- <p><strong>KENALI JUDOL 2.0</strong></p>
- <p>Proyek edukasi mandiri untuk meningkatkan
- kesadaran masyarakat terhadap bahaya judi online.</p>
- <span class="tag">EDUKASI • KESADARAN • PENCEGAHAN</span>
-</section>
-
-</main>
-
-<footer>
- KENALI JUDOL 2.0<br>
- Website edukasi, bukan situs perjudian.<br>
- © 2026
-</footer>
-
-<script>
-function calculate(){
- const daily=Number(document.getElementById("daily").value);
- const days=Number(document.getElementById("days").value);
-
- if(!Number.isFinite(daily)||!Number.isFinite(days)||
- daily<=0||days<=0||days>3650){
-  alert("Masukkan angka yang valid.");
-  return;
- }
-
- const total=daily*days;
-
- document.getElementById("total").textContent=
- "Rp"+total.toLocaleString("id-ID");
-
- document.getElementById("detail").textContent=
- "Ilustrasi Rp"+daily.toLocaleString("id-ID")+
- " per hari selama "+days+
- " hari menghasilkan total Rp"+
- total.toLocaleString("id-ID")+".";
-
- document.getElementById("result").style.display="block";
-}
-</script>
-
 </body>
 </html>
