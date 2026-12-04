@@ -2,7 +2,7 @@
 <html lang="id"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#081323"><meta name="description" content="KENALI JUDOL — pusat edukasi interaktif tentang risiko judi online, keamanan digital, keuangan, dan dukungan.">
-<title>KENALI JUDOL 4.0 — Pusat Edukasi Digital by ANGGARA YOGA PRATAMA.COM</title>
+<title>KENALI JUDOL 4.0 — Pusat Edukasi Digital</title>
 <style>
 :root{--bg:#081323;--p:#102139;--p2:#172d48;--tx:#eff6ff;--mut:#a9bbd0;--line:#2b425d;--a:#55dfd2;--b:#8eacff;--warn:#ffd17d;--shadow:0 22px 60px #0005}
 [data-theme=light]{--bg:#f1f5fa;--p:#fff;--p2:#e8f0f8;--tx:#14263c;--mut:#52667e;--line:#d1dce8;--a:#087f79;--b:#315ec7;--warn:#946000;--shadow:0 18px 45px #19334b14}
@@ -79,4 +79,5 @@ let stored={};try{stored=JSON.parse(localStorage.getItem(pk)||'{}')}catch(e){}bo
 $('goal').oninput=()=>{localStorage.setItem(gk,$('goal').value);$('saved').textContent='Tersimpan otomatis di browser ini.'};
 $('reset').onclick=()=>{boxes.forEach(b=>b.checked=false);updatePlan();toast('Checklist diatur ulang.')};
 $('download').onclick=()=>{let lines=['KENALI JUDOL — RENCANA AKSI','Tujuan pribadi: '+($('goal').value||'(belum diisi)'),'','Checklist:'];boxes.forEach(b=>lines.push((b.checked?'[x] ':'[ ] ')+b.parentElement.innerText.trim()));let u=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'})),a=document.createElement('a');a.href=u;a.download='rencana-aksi-kenali-judol.txt';a.click();URL.revokeObjectURL(u);toast('Rencana aksi disiapkan.')};
-</script></body></html>
+Pembuat dan pengembang
+ANGGARA YOGA PRATAMA</script></body></html>
